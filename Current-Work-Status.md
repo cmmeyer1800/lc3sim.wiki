@@ -1,6 +1,6 @@
 Completed OPCodes:
-ADD, AND, NOT, BR, TRAP, LD, LDI, LDR, LEA, ST, STI, STR
+ADD, AND, NOT, BR, TRAP, LD, LDI, LDR, LEA, ST, STI, STR, JMP
 
 ***
 Uncompleted OPCodes:
-JMP, JSR
+JSR
