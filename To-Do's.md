@@ -1,1 +1,1 @@
-* Check setCC, make sure that it is called where needed by operations.
+To Do's are currently cleared waiting to find bugs to fill to do with.
